@@ -1,0 +1,69 @@
+InvoiceID,OrderDate,CustomerName,CustomerEmail,CustomerAddress,ItemDescription,Quantity,UnitPrice
+INV-1001,2024-06-10,Priya Nair,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",Website Maintenance - Monthly,2,120.0
+INV-1001,2024-06-10,  Priya Nair ,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",Email Newsletter Setup,1,150.0
+INV-1001,2024-06-10,Priya Nair,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",Custom Product Photography,1,275.0
+INV-1001,2024-06-10,Priya Nair,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",LANDING PAGE BUILD,,600.0
+INV-1002,2024-07-11,Marcus Ortiz,m.ortiz@example.com,"17 Baywood St, Denver, CO 80202",  Landing Page Build ,1,600.0
+INV-1003,2024-06-19,Marcus Ortiz,m.ortiz@example.com,"17 Baywood St, Denver, CO 80202",Social Media Management - Basic,2,200.0
+INV-1003,2024-06-19,Marcus Ortiz,m.ortiz@example.com,"17 Baywood St, Denver, CO 80202",Custom Product Photography,1,275.0
+INV-1003,2024-06-19,  Marcus Ortiz ,m.ortiz@example.com,"17 Baywood St, Denver, CO 80202",Website Maintenance - Monthly,2,120.0
+INV-1003,2024-06-19,  Marcus Ortiz ,m.ortiz@example.com,"17 Baywood St, Denver, CO 80202",Landing Page Build,3,600.0
+INV-1004,2024-07-05,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",SEO Audit & Report,2,450.0
+INV-1004,2024-07-05,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",  Consulting Session (1 hr) ,3,
+INV-1004,2024-07-05,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Custom Product Photography,2,275.0
+INV-1004,2024-07-05,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Landing Page Build,3,600.0
+INV-1005,2024-06-08,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Social Media Management - Basic,2,200.0
+INV-1005,2024-06-08,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Landing Page Build,1,600.0
+INV-1005,2024-06-08,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Email Newsletter Setup,2,150.0
+INV-1005,2024-06-08,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Logo Design Package,2,350.0
+INV-1006,2024-06-18,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Logo Design Package,3,350.0
+INV-1006,2024-06-18,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Website Maintenance - Monthly,2,120.0
+INV-1006,2024-06-18,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",SEO Audit & Report,3,450.0
+INV-1006,2024-06-18,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",SOCIAL MEDIA MANAGEMENT - BASIC,2,200.0
+INV-1007,2024-06-14,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Social Media Management - Basic,2,200.0
+INV-1007,2024-06-14,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",SEO Audit & Report,1,450.0
+INV-1007,2024-06-14,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Logo Design Package,2,350.0
+INV-1008,2024-06-18,  Sofia Alvarez ,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",SEO Audit & Report,1,450.0
+INV-1008,2024-06-18,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Email Newsletter Setup,3,150.0
+INV-1008,2024-06-18,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Consulting Session (1 hr),3,90.0
+INV-1008,2024-06-18,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Logo Design Package,1,350.0
+INV-1009,2024-06-21,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Website Maintenance - Monthly,3,120.0
+INV-1009,2024-06-21,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Consulting Session (1 hr),2,90.0
+INV-1010,2024-06-04,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Logo Design Package,2,350.0
+INV-1010,2024-06-04,JAMES O'CONNELL,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Email Newsletter Setup,1,150.0
+INV-1011,2024-06-07,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Website Maintenance - Monthly,3,120.0
+INV-1011,2024-06-07,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Email Newsletter Setup,2,150.0
+INV-1011,2024-06-07,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Logo Design Package,1,350.0
+INV-1012,2024-07-01,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Custom Product Photography,3,275.0
+INV-1012,2024-07-01,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",  Website Maintenance - Monthly ,3,120.0
+INV-1012,2024-07-01,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Logo Design Package,3,350.0
+INV-1012,2024-07-01,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Landing Page Build,1,600.0
+INV-1013,2024-06-06,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",SEO Audit & Report,1,450.0
+INV-1013,2024-06-06,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Logo Design Package,2,350.0
+INV-1013,2024-06-06,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Social Media Management - Basic,1,200.0
+INV-1014,2024-06-15,  Ben Whitfield ,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",  Email Newsletter Setup ,3,150.0
+INV-1014,2024-06-15,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Social Media Management - Basic,2,200.0
+INV-1015,2024-06-23,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",SEO Audit & Report,1,450.0
+INV-1015,2024-06-23,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Social Media Management - Basic,1,200.0
+INV-1015,2024-06-23,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Website Maintenance - Monthly,3,120.0
+INV-1015,2024-06-23,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Logo Design Package,3,350.0
+INV-1016,2024-06-08,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Consulting Session (1 hr),3,90.0
+INV-1016,2024-06-08,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Email Newsletter Setup,3,150.0
+INV-1016,2024-06-08,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Logo Design Package,1,350.0
+INV-1016,2024-06-08,  Ben Whitfield ,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Landing Page Build,1,600.0
+INV-1017,2024-07-12,James O'Connell,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",Email Newsletter Setup,2,150.0
+INV-1017,2024-07-12,  James O'Connell ,james.oconnell@example.com,"56 Harrow Lane, Chicago, IL 60601",SEO Audit & Report,1,450.0
+INV-1018,2024-06-07,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Landing Page Build,1,600.0
+INV-1018,2024-06-07,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",Email Newsletter Setup,2,150.0
+INV-1019,2024-06-21,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Landing Page Build,1,600.0
+INV-1019,2024-06-21,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Email Newsletter Setup,2,150.0
+INV-1019,2024-06-21,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Logo Design Package,3,350.0
+INV-1020,2024-06-09,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Website Maintenance - Monthly,2,120.0
+INV-1020,2024-06-09,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Landing Page Build,1,600.0
+INV-1021,2024-06-08,Ben Whitfield,ben.whitfield@example.com,"1420 Cedar Ridge Rd, Portland, OR 97201",SEO Audit & Report,3,450.0
+INV-1022,2024-07-06,Laura Bennett,laura.bennett@example.com,"482 Wilmot Ave, Austin, TX 73301",Consulting Session (1 hr),1,90.0
+INV-1023,2024-06-29,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Logo Design Package,2,350.0
+INV-1024,2024-07-03,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Custom Product Photography,3,275.0
+INV-1024,2024-07-03,Sofia Alvarez,sofia.alvarez@example.com,"231 Magnolia Ct, Miami, FL 33101",Consulting Session (1 hr),1,90.0
+INV-1025,2024-07-06,PRIYA NAIR,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",Email Newsletter Setup,2,150.0
+INV-1025,2024-07-06,Priya Nair,priya.nair@example.com,"990 Fernwood Dr, Seattle, WA 98101",Logo Design Package,1,350.0
